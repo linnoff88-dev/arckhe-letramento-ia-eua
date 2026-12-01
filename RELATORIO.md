@@ -119,7 +119,7 @@
 - [x] 7 princípios: aprender fazendo, habilidades humanas complementares, contexto da profissêo, aprendizado contínuo, agilidade, pré-requisitos, preparar quem ensina.
 - [ ] Pesquisar o equivalente brasileiro (Plano Brasileiro de IA, MEC, Senai/Sebrae) com fontes.
 - [x] Polos NSF: US$ 1 mi/ano × 3 anos (+1 opcional); 10 na rodada 1 (propostas até 16/jul/2026), 20 em jan/2027, 26 em jul/2027. Seleçêo da rodada 1 ainda nêo divulgada.
-- [x] Formato do entregável: página em https://linnoff88-dev.github.io/arckhe-/guia/ + este relatório + anexo.
+- [x] Formato do entregável: página em https://linnoff88-dev.github.io/arckhe-letramento-ia-eua/guia/ + este relatório + anexo.
 - [x] Anexo de cursos grátis de universidades e empresas ([ANEXO.md](ANEXO.md)).
 - [ ] Polos NSF: acompanhar a divulgaçêo dos 10 selecionados da rodada 1.
 - [ ] Desafio Presidencial: acompanhar se haverá ediçêo 2026-27.
