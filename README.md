@@ -1,4 +1,4 @@
-[![arckhe-letramento-ia-eua — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-letramento-ia-eua/)
+[![arckhe-letramento-ia-eua — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-letramento-ia-eua/guia/index.html)
 
 # Letramento em IA nos EUA
 
@@ -11,4 +11,4 @@ Levantamento (set/2026) do que o governo dos EUA está fazendo em letramento em 
 - Anexo: [ANEXO.md](ANEXO.md) — cursos e materiais de IA de universidades, ONGs e empresas (IBM, AWS, Microsoft, Google, Anthropic, OpenAI, Cisco, Oracle, MIT, Harvard, Code.org…), marcando o que é 100% grátis, se o certificado é grátis e se tem português.
 - Notas brutas da pesquisa (não verificadas): [fontes/](fontes/).
 
-Parte do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-letramento-ia-eua).
+Parte do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-letramento-ia-eua/guia/index.html).
