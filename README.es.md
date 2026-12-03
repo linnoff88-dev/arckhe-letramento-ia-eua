@@ -9,4 +9,4 @@ Recopilación (sept/2026) de lo que está haciendo el gobierno de EE. UU. en alf
 - Anexo: [ANEXO.md](ANEXO.md) — cursos y materiales de IA de universidades, ONG y empresas (IBM, AWS, Microsoft, Google, Anthropic, OpenAI, Cisco, Oracle, MIT, Harvard, Code.org…), indicando cuáles son 100 % gratuitos, si el certificado es gratuito y si están en portugués.
 - Notas brutas de la investigación (sin verificar): [fontes/](fontes/).
 
-Parte de [ARCKHÉ AI](https://ARCKHÉ AI).
+Parte de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
